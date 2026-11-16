@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Borrar el pasado y arrasar en el presente</title>
+      <description>Rebelión · Colombia — https://rebelion.org/borrar-el-pasado-y-arrasar-en-el-presente/</description>
+      <link>https://rebelion.org/borrar-el-pasado-y-arrasar-en-el-presente/</link>
+      <guid isPermaLink="false">e3ebbdf4287ec09c</guid>
+      <pubDate>Mon, 16 Nov 2026 22:22:51 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/e3ebbdf4287ec09c.mp3" length="2342016" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Patria milagro o nacional-cristianismo</title>
       <description>Rebelión · Colombia — https://rebelion.org/patria-milagro-o-nacional-cristianismo/</description>
       <link>https://rebelion.org/patria-milagro-o-nacional-cristianismo/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">a883da42fcbb9d4d</guid>
       <pubDate>Sat, 24 Oct 2026 16:19:36 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/a883da42fcbb9d4d.mp3" length="4316400" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Resistir al Gobierno De la Espriella, lacayo del imperialismo yanqui y verdugo del pueblo colombiano</title>
-      <description>Rebelión · Colombia — https://rebelion.org/resistir-al-gobierno-de-la-espriella-lacayo-del-imperialismo-yanqui-y-verdugo-del-pueblo-colombiano/</description>
-      <link>https://rebelion.org/resistir-al-gobierno-de-la-espriella-lacayo-del-imperialismo-yanqui-y-verdugo-del-pueblo-colombiano/</link>
-      <guid isPermaLink="false">03eebedef6afbb77</guid>
-      <pubDate>Sat, 24 Oct 2026 16:18:40 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/03eebedef6afbb77.mp3" length="7759728" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
