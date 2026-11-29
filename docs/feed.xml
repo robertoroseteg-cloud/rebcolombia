@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El paro nacional del 19 de noviembre, la acción de masas y las perspectivas de una alternativa popular.</title>
+      <description>Rebelión · Colombia — https://rebelion.org/el-paro-nacional-del-19-de-noviembre-la-accion-de-masas-y-las-perspectivas-de-una-alternativa-popular/</description>
+      <link>https://rebelion.org/el-paro-nacional-del-19-de-noviembre-la-accion-de-masas-y-las-perspectivas-de-una-alternativa-popular/</link>
+      <guid isPermaLink="false">73a6545aaecceb6f</guid>
+      <pubDate>Sun, 29 Nov 2026 20:55:57 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/73a6545aaecceb6f.mp3" length="19274976" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Profesorado universitario, a alzar la voz</title>
+      <description>Rebelión · Colombia — https://rebelion.org/profesorado-universitario-a-alzar-la-voz/</description>
+      <link>https://rebelion.org/profesorado-universitario-a-alzar-la-voz/</link>
+      <guid isPermaLink="false">9d7f43c811ea472e</guid>
+      <pubDate>Sun, 29 Nov 2026 20:44:23 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/9d7f43c811ea472e.mp3" length="2536416" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El ascenso del tigre Abelardo y el fascismo dependiente colombiano</title>
       <description>Rebelión · Colombia — https://rebelion.org/el-ascenso-del-tigre-abelardo-y-el-fascismo-dependiente-colombiano/</description>
       <link>https://rebelion.org/el-ascenso-del-tigre-abelardo-y-el-fascismo-dependiente-colombiano/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">1b950da08dba121e</guid>
       <pubDate>Mon, 26 Oct 2026 18:46:43 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/1b950da08dba121e.mp3" length="7075152" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Colombia sin Dirección: Abelardo de la Espriella un chivo sin cabeza</title>
-      <description>Rebelión · Colombia — https://rebelion.org/colombia-sin-direccion-abelardo-de-la-espriella-un-chivo-sin-cabeza/</description>
-      <link>https://rebelion.org/colombia-sin-direccion-abelardo-de-la-espriella-un-chivo-sin-cabeza/</link>
-      <guid isPermaLink="false">43bdbfb10d99fe35</guid>
-      <pubDate>Sun, 25 Oct 2026 16:37:44 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/43bdbfb10d99fe35.mp3" length="1978272" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La protesta callejera en modo oposición política</title>
-      <description>Rebelión · Colombia — https://rebelion.org/la-protesta-callejera-en-modo-oposicion-politica/</description>
-      <link>https://rebelion.org/la-protesta-callejera-en-modo-oposicion-politica/</link>
-      <guid isPermaLink="false">37470774f87df9bf</guid>
-      <pubDate>Sun, 25 Oct 2026 16:37:22 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/37470774f87df9bf.mp3" length="3259584" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
