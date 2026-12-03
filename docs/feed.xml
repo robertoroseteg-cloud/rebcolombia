@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Recordando a los dominantes colombianos a Carl Schmit</title>
+      <description>Rebelión · Colombia — https://rebelion.org/recordandoles-a-los-dominantes-colombianos-a-carl-schmit/</description>
+      <link>https://rebelion.org/recordandoles-a-los-dominantes-colombianos-a-carl-schmit/</link>
+      <guid isPermaLink="false">b5c8a2053d1cb1ea</guid>
+      <pubDate>Thu, 03 Dec 2026 15:11:27 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/b5c8a2053d1cb1ea.mp3" length="2785968" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El Palacio de Justicia, ¿quién tenía la razón?</title>
       <description>Rebelión · Colombia — https://rebelion.org/el-palacio-de-justicia-quien-tenia-la-razon/</description>
       <link>https://rebelion.org/el-palacio-de-justicia-quien-tenia-la-razon/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">4eb2adb2d6fa72fe</guid>
       <pubDate>Wed, 28 Oct 2026 18:25:24 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/4eb2adb2d6fa72fe.mp3" length="5478192" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«Estamos ad portas de una crisis autoritaria»: profesor Eduardo Pizarro en el seminario internacional de los 40 años del IEPRI</title>
-      <description>Rebelión · Colombia — https://rebelion.org/estamos-ad-portas-de-una-crisis-autoritaria-profesor-eduardo-pizarro-en-el-seminario-internacional-de-los-40-anos-del-iepri/</description>
-      <link>https://rebelion.org/estamos-ad-portas-de-una-crisis-autoritaria-profesor-eduardo-pizarro-en-el-seminario-internacional-de-los-40-anos-del-iepri/</link>
-      <guid isPermaLink="false">714293f871642cf3</guid>
-      <pubDate>Tue, 27 Oct 2026 18:25:28 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/714293f871642cf3.mp3" length="19045296" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
