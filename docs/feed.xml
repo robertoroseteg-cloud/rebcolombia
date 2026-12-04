@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Las calles también hablan</title>
+      <description>Rebelión · Colombia — https://rebelion.org/las-calles-tambien-hablan/</description>
+      <link>https://rebelion.org/las-calles-tambien-hablan/</link>
+      <guid isPermaLink="false">60fe889e88ce647a</guid>
+      <pubDate>Fri, 04 Dec 2026 21:03:32 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/60fe889e88ce647a.mp3" length="810576" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Que la camarilla oligárquica pague la actual crisis fiscal del Estado</title>
+      <description>Rebelión · Colombia — https://rebelion.org/colombia-que-la-camarilla-oligarquica-pague-la-actual-crisis-fiscal-del-estado/</description>
+      <link>https://rebelion.org/colombia-que-la-camarilla-oligarquica-pague-la-actual-crisis-fiscal-del-estado/</link>
+      <guid isPermaLink="false">4bc2a548f99f8adb</guid>
+      <pubDate>Fri, 04 Dec 2026 21:03:12 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/4bc2a548f99f8adb.mp3" length="3139488" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Recordando a los dominantes colombianos a Carl Schmit</title>
       <description>Rebelión · Colombia — https://rebelion.org/recordandoles-a-los-dominantes-colombianos-a-carl-schmit/</description>
       <link>https://rebelion.org/recordandoles-a-los-dominantes-colombianos-a-carl-schmit/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">a5ebe37381a3e5f7</guid>
       <pubDate>Thu, 05 Nov 2026 20:08:26 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/a5ebe37381a3e5f7.mp3" length="2338992" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Colombia y el caos institucional, fiscal, socioeconómico y político</title>
-      <description>Rebelión · Colombia — https://rebelion.org/colombia-y-el-caos-institucional-fiscal-socioeconomico-y-politico/</description>
-      <link>https://rebelion.org/colombia-y-el-caos-institucional-fiscal-socioeconomico-y-politico/</link>
-      <guid isPermaLink="false">adc01c4292143c98</guid>
-      <pubDate>Thu, 29 Oct 2026 18:34:15 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/adc01c4292143c98.mp3" length="2720880" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Acumulación por aseguramiento</title>
-      <description>Rebelión · Colombia — https://rebelion.org/acumulacion-por-aseguramiento/</description>
-      <link>https://rebelion.org/acumulacion-por-aseguramiento/</link>
-      <guid isPermaLink="false">4eb2adb2d6fa72fe</guid>
-      <pubDate>Wed, 28 Oct 2026 18:25:24 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/4eb2adb2d6fa72fe.mp3" length="5478192" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
