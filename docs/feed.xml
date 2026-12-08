@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El éxodo silencioso que provoca la minería ilegal en el Chocó y Nariño</title>
+      <description>Rebelión · Colombia — https://rebelion.org/el-exodo-silencioso-que-provoca-la-mineria-ilegal-en-el-choco-y-narino/</description>
+      <link>https://rebelion.org/el-exodo-silencioso-que-provoca-la-mineria-ilegal-en-el-choco-y-narino/</link>
+      <guid isPermaLink="false">abbfeb4210ebd045</guid>
+      <pubDate>Tue, 08 Dec 2026 23:41:57 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/abbfeb4210ebd045.mp3" length="12060864" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Capitalismo salvaje y perversidad en la reforma al sistema de salud</title>
       <description>Rebelión · Colombia — https://rebelion.org/capitalismo-salvaje-y-perversidad-en-la-reforma-al-sistema-de-salud/</description>
       <link>https://rebelion.org/capitalismo-salvaje-y-perversidad-en-la-reforma-al-sistema-de-salud/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">82dfbdb4e1e8289f</guid>
       <pubDate>Mon, 09 Nov 2026 22:33:05 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/82dfbdb4e1e8289f.mp3" length="2743776" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Derecho a la memoria</title>
-      <description>Rebelión · Colombia — https://rebelion.org/derecho-a-la-memoria/</description>
-      <link>https://rebelion.org/derecho-a-la-memoria/</link>
-      <guid isPermaLink="false">7292f653df7746a3</guid>
-      <pubDate>Thu, 05 Nov 2026 20:11:32 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/7292f653df7746a3.mp3" length="1854720" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
