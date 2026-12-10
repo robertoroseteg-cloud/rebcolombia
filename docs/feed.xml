@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Los derechos humanos más vigentes que nunca en sus 78 años de la declaración</title>
+      <description>Rebelión · Colombia — https://rebelion.org/los-derechos-humanos-mas-vigentes-que-nunca-en-sus-78-anos-de-la-declaracion/</description>
+      <link>https://rebelion.org/los-derechos-humanos-mas-vigentes-que-nunca-en-sus-78-anos-de-la-declaracion/</link>
+      <guid isPermaLink="false">670c3ea9ed2dd6c9</guid>
+      <pubDate>Thu, 10 Dec 2026 03:24:25 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/670c3ea9ed2dd6c9.mp3" length="2180592" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Carl Schmitt, ideólogo vergonzante del Bloque de Poder Contrainsurgente colombiano</title>
+      <description>Rebelión · Colombia — https://rebelion.org/carl-schmitt-ideologo-vergonzante-del-bloque-de-poder-contrainsurgente-colombiano/</description>
+      <link>https://rebelion.org/carl-schmitt-ideologo-vergonzante-del-bloque-de-poder-contrainsurgente-colombiano/</link>
+      <guid isPermaLink="false">fa294c14eb514963</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:10 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/fa294c14eb514963.mp3" length="2325744" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El éxodo silencioso que provoca la minería ilegal en el Chocó y Nariño</title>
       <description>Rebelión · Colombia — https://rebelion.org/el-exodo-silencioso-que-provoca-la-mineria-ilegal-en-el-choco-y-narino/</description>
       <link>https://rebelion.org/el-exodo-silencioso-que-provoca-la-mineria-ilegal-en-el-choco-y-narino/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">182b1dfe1ff89b1c</guid>
       <pubDate>Wed, 11 Nov 2026 19:45:34 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/182b1dfe1ff89b1c.mp3" length="3374496" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Nos estamos volviendo un país paria?</title>
-      <description>Rebelión · Colombia — https://rebelion.org/nos-estamos-volviendo-un-pais-paria/</description>
-      <link>https://rebelion.org/nos-estamos-volviendo-un-pais-paria/</link>
-      <guid isPermaLink="false">59fb05797eb7c206</guid>
-      <pubDate>Mon, 09 Nov 2026 22:33:35 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/59fb05797eb7c206.mp3" length="1968768" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La crisis fiscal del Estado y el ajuste de Abelardo</title>
-      <description>Rebelión · Colombia — https://rebelion.org/la-crisis-fiscal-del-estado-y-el-ajuste-de-abelardo/</description>
-      <link>https://rebelion.org/la-crisis-fiscal-del-estado-y-el-ajuste-de-abelardo/</link>
-      <guid isPermaLink="false">82dfbdb4e1e8289f</guid>
-      <pubDate>Mon, 09 Nov 2026 22:33:05 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/82dfbdb4e1e8289f.mp3" length="2743776" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

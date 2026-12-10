@@ -1,5 +1,23 @@
 [
   {
+    "id": "670c3ea9ed2dd6c9",
+    "titulo": "Los derechos humanos más vigentes que nunca en sus 78 años de la declaración",
+    "fuente": "Rebelión · Colombia",
+    "enlace": "https://rebelion.org/los-derechos-humanos-mas-vigentes-que-nunca-en-sus-78-anos-de-la-declaracion/",
+    "archivo": "670c3ea9ed2dd6c9.mp3",
+    "bytes": 2180592,
+    "timestamp": 1796873065
+  },
+  {
+    "id": "fa294c14eb514963",
+    "titulo": "Carl Schmitt, ideólogo vergonzante del Bloque de Poder Contrainsurgente colombiano",
+    "fuente": "Rebelión · Colombia",
+    "enlace": "https://rebelion.org/carl-schmitt-ideologo-vergonzante-del-bloque-de-poder-contrainsurgente-colombiano/",
+    "archivo": "fa294c14eb514963.mp3",
+    "bytes": 2325744,
+    "timestamp": 1796872990
+  },
+  {
     "id": "abbfeb4210ebd045",
     "titulo": "El éxodo silencioso que provoca la minería ilegal en el Chocó y Nariño",
     "fuente": "Rebelión · Colombia",
@@ -160,23 +178,5 @@
     "archivo": "182b1dfe1ff89b1c.mp3",
     "bytes": 3374496,
     "timestamp": 1794426334
-  },
-  {
-    "id": "59fb05797eb7c206",
-    "titulo": "¿Nos estamos volviendo un país paria?",
-    "fuente": "Rebelión · Colombia",
-    "enlace": "https://rebelion.org/nos-estamos-volviendo-un-pais-paria/",
-    "archivo": "59fb05797eb7c206.mp3",
-    "bytes": 1968768,
-    "timestamp": 1794263615
-  },
-  {
-    "id": "82dfbdb4e1e8289f",
-    "titulo": "La crisis fiscal del Estado y el ajuste de Abelardo",
-    "fuente": "Rebelión · Colombia",
-    "enlace": "https://rebelion.org/la-crisis-fiscal-del-estado-y-el-ajuste-de-abelardo/",
-    "archivo": "82dfbdb4e1e8289f.mp3",
-    "bytes": 2743776,
-    "timestamp": 1794263585
   }
 ]
