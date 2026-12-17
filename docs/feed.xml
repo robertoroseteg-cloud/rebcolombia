@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Democracia en riesgo ante facultades especiales al presidente</title>
+      <description>Rebelión · Colombia — https://rebelion.org/democracia-en-riesgo-ante-facultades-especiales-al-presidente/</description>
+      <link>https://rebelion.org/democracia-en-riesgo-ante-facultades-especiales-al-presidente/</link>
+      <guid isPermaLink="false">e5475186e647401c</guid>
+      <pubDate>Thu, 17 Dec 2026 17:59:22 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/e5475186e647401c.mp3" length="2142000" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Qué paz? La salida política en tiempos de fascistización securitaria</title>
       <description>Rebelión · Colombia — https://rebelion.org/que-paz-la-salida-politica-en-tiempos-de-fascistizacion-securitaria/</description>
       <link>https://rebelion.org/que-paz-la-salida-politica-en-tiempos-de-fascistizacion-securitaria/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">45a5da33677ce748</guid>
       <pubDate>Sat, 14 Nov 2026 18:20:03 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/45a5da33677ce748.mp3" length="2977632" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Reformas para el rescate fiscal y reducción de la deuda pública</title>
-      <description>Rebelión · Colombia — https://rebelion.org/reformas-para-el-rescate-fiscal-y-reduccion-de-la-deuda-publica/</description>
-      <link>https://rebelion.org/reformas-para-el-rescate-fiscal-y-reduccion-de-la-deuda-publica/</link>
-      <guid isPermaLink="false">8bda0902e6ca04e5</guid>
-      <pubDate>Fri, 13 Nov 2026 19:54:19 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/8bda0902e6ca04e5.mp3" length="3037248" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
