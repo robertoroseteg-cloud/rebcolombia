@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>De El Roble a Pasto: cuando el poder presidencial intimida, la democracia y los derechos humanos quedan en riesgo.</title>
+      <description>Rebelión · Colombia — https://rebelion.org/de-el-roble-a-pasto-cuando-el-poder-presidencial-intimida-la-democracia-y-los-derechos-humanos-quedan-en-riesgo/</description>
+      <link>https://rebelion.org/de-el-roble-a-pasto-cuando-el-poder-presidencial-intimida-la-democracia-y-los-derechos-humanos-quedan-en-riesgo/</link>
+      <guid isPermaLink="false">63e8cb9319121232</guid>
+      <pubDate>Fri, 18 Dec 2026 17:48:05 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/63e8cb9319121232.mp3" length="2530512" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Democracia en riesgo ante facultades especiales al presidente</title>
       <description>Rebelión · Colombia — https://rebelion.org/democracia-en-riesgo-ante-facultades-especiales-al-presidente/</description>
       <link>https://rebelion.org/democracia-en-riesgo-ante-facultades-especiales-al-presidente/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">cd2b4d9c529d467d</guid>
       <pubDate>Sat, 14 Nov 2026 18:21:31 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/cd2b4d9c529d467d.mp3" length="3993120" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Fondo Milagro o contratadero?</title>
-      <description>Rebelión · Colombia — https://rebelion.org/fondo-milagro-o-contratadero/</description>
-      <link>https://rebelion.org/fondo-milagro-o-contratadero/</link>
-      <guid isPermaLink="false">45a5da33677ce748</guid>
-      <pubDate>Sat, 14 Nov 2026 18:20:03 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/45a5da33677ce748.mp3" length="2977632" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
