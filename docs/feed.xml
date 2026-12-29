@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Solidaridad con Cuba. ¡Fuera las garras imperialistas de la patria de Martí!</title>
+      <description>Rebelión · Colombia — https://rebelion.org/solidaridad-con-cuba-fuera-las-garras-imperialistas-de-la-patria-de-marti/</description>
+      <link>https://rebelion.org/solidaridad-con-cuba-fuera-las-garras-imperialistas-de-la-patria-de-marti/</link>
+      <guid isPermaLink="false">73f2503e3b23d84e</guid>
+      <pubDate>Tue, 29 Dec 2026 20:13:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/73f2503e3b23d84e.mp3" length="1298160" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La sorpresiva ruptura simultánea de las relaciones diplomáticas de Colombia con Cuba y con Nicaragua: algunas reflexiones</title>
       <description>Rebelión · Colombia — https://rebelion.org/la-sorpresiva-ruptura-simultanea-de-las-relaciones-diplomaticas-de-colombia-con-cuba-y-con-nicaragua-algunas-reflexiones/</description>
       <link>https://rebelion.org/la-sorpresiva-ruptura-simultanea-de-las-relaciones-diplomaticas-de-colombia-con-cuba-y-con-nicaragua-algunas-reflexiones/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">236f2b43c4bf6d7a</guid>
       <pubDate>Wed, 02 Dec 2026 11:03:19 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/236f2b43c4bf6d7a.mp3" length="5531760" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El paro nacional del 19 de noviembre, la acción de masas y las perspectivas de una alternativa popular.</title>
-      <description>Rebelión · Colombia — https://rebelion.org/el-paro-nacional-del-19-de-noviembre-la-accion-de-masas-y-las-perspectivas-de-una-alternativa-popular/</description>
-      <link>https://rebelion.org/el-paro-nacional-del-19-de-noviembre-la-accion-de-masas-y-las-perspectivas-de-una-alternativa-popular/</link>
-      <guid isPermaLink="false">73a6545aaecceb6f</guid>
-      <pubDate>Sun, 29 Nov 2026 20:55:57 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/73a6545aaecceb6f.mp3" length="19274976" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
