@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Cuba y Nuestra América: bombardeada</title>
+      <description>Rebelión · Colombia — https://rebelion.org/cuba-y-nuestra-america-bombardeada/</description>
+      <link>https://rebelion.org/cuba-y-nuestra-america-bombardeada/</link>
+      <guid isPermaLink="false">28b73a50e45668bc</guid>
+      <pubDate>Thu, 31 Dec 2026 20:01:44 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/28b73a50e45668bc.mp3" length="3631536" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Solidaridad con Cuba. ¡Fuera las garras imperialistas de la patria de Martí!</title>
       <description>Rebelión · Colombia — https://rebelion.org/solidaridad-con-cuba-fuera-las-garras-imperialistas-de-la-patria-de-marti/</description>
       <link>https://rebelion.org/solidaridad-con-cuba-fuera-las-garras-imperialistas-de-la-patria-de-marti/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">bd8b861063237830</guid>
       <pubDate>Wed, 02 Dec 2026 11:03:56 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/bd8b861063237830.mp3" length="2644416" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Homenaje a Alfonso Romero Buj en el 50 aniversario de su asesinato</title>
-      <description>Rebelión · Colombia — https://rebelion.org/homenaje-a-alfonso-romero-buj-en-el-50-aniversario-de-su-asesinato/</description>
-      <link>https://rebelion.org/homenaje-a-alfonso-romero-buj-en-el-50-aniversario-de-su-asesinato/</link>
-      <guid isPermaLink="false">236f2b43c4bf6d7a</guid>
-      <pubDate>Wed, 02 Dec 2026 11:03:19 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcolombia/episodios/236f2b43c4bf6d7a.mp3" length="5531760" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
